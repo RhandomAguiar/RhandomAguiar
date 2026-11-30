@@ -56,23 +56,3 @@
 
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=RhandomAguiar&show_icons=true&hide_border=true&bg_color=0D1117&title_color=D3A625&icon_color=AE0001&text_color=EEEEEE" alt="Estatísticas do GitHub" />
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RhandomAguiar&layout=compact&hide_border=true&bg_color=0D1117&title_color=D3A625&text_color=EEEEEE" alt="Linguagens mais usadas" />
-
-</div>
-
----
-
-## 🦉 Envie uma Coruja
-
-<div align="center">
-
-<a href="mailto:rhandomaguiar10@gmail.com"><img src="https://img.shields.io/badge/E--mail-AE0001?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
-<a href="https://www.linkedin.com/in/rhandom-aguiar-40a1b121a/"><img src="https://img.shields.io/badge/LinkedIn-D3A625?style=for-the-badge&logo=linkedin&logoColor=black" alt="LinkedIn" /></a>
-<a href="https://github.com/RhandomAguiar"><img src="https://img.shields.io/badge/GitHub-740001?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-
-<br><br>
-
-<i>"Malfeito feito." 🪄</i>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D3A625,50:AE0001,100:740001&height=120&section=footer" width="100%" alt="Rodapé" />
-
-</div>
