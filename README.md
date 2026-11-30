@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:740001,50:AE0001,100:D3A625&height=200&section=header&text=Bem%20vindo%20ao%20meu%20perfil&fontSize=45&fontColor=EEBA30&animation=fadeIn&fontAlignY=38&desc=Onde%20o%20c%C3%B3digo%20vira%20magia&descAlignY=58&descSize=18" width="100%" alt="Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:740001,50:AE0001,100:D3A625&height=200&section=header&text=Bem-vindo%20ao%20meu%20perfil!%20Aqui%20o%20c%C3%B3digo%20vira%20magia&fontSize=28&fontColor=EEBA30&animation=fadeIn&fontAlignY=45" width="100%" alt="Bem-vindo ao meu perfil! Aqui o código vira magia" />
+
+<h2>✨</h2>
 
 <a href="https://github.com/RhandomAguiar">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&duration=3500&pause=1500&color=D3A625&center=true&vCenter=true&width=700&height=70&repeat=true&lines=%F0%9F%AA%84+Lumos+Maxima!;Hey+there%2C+I%27m+Rhandom+Aguiar+%E2%9C%A8" alt="Feitiço escrevendo: Hey there, I'm Rhandom Aguiar" />
