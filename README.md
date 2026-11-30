@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:740001,50:AE0001,100:D3A625&height=200&section=header&text=Welcome%20to%20my%20profile!&fontSize=45&fontColor=EEBA30&animation=fadeIn&fontAlignY=45" width="100%" alt="Welcome to my profile!" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:740001,50:AE0001,100:D3A625&height=140&section=header&animation=fadeIn" width="100%" alt="Banner" />
+
+<a href="https://github.com/RhandomAguiar">
+  <img src="https://readme-typing-svg.demolab.com?font=Cinzel+Decorative&weight=700&size=42&duration=3000&pause=100000&color=EEBA30&center=true&vCenter=true&width=800&height=90&repeat=false&lines=Welcome+to+my+profile!" alt="Welcome to my profile!" />
+</a>
 
 <h3>Where code turns into magic ✨</h3>
 
